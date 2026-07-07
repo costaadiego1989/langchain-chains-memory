@@ -1,0 +1,19 @@
+{
+  "name": "aula-03-langchain",
+  "type": "module",
+  "scripts": {
+    "ex1": "tsx src/01-chain-basica.ts",
+    "ex2": "tsx src/02-output-parser.ts",
+    "ex3": "tsx src/03-memory.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.2.1",
+    "@langchain/openai": "^1.5.3",
+    "@types/node": "^26.1.0",
+    "dotenv": "^17.4.2",
+    "langchain": "^1.5.2",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3",
+    "zod": "^4.4.3"
+  }
+}
